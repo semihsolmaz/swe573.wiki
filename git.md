@@ -1,4 +1,8 @@
-Git is an open-source _version control system_ that allow tracking the changes in a set of files. Also, it allows collaboration with its features.
+Git is an open-source _version control system_ that allows tracking the changes in a set of files. Also, it allows collaboration between users using remote repositories.
+
+Detailed documentation can be found on [official website for git](https://git-scm.com/).
+
+***
 
 Basic git workflow for a developer is:
 1. Isolate
@@ -6,6 +10,7 @@ Basic git workflow for a developer is:
 3. Update
 4. Share
 
+Programmer isolate the code and work on their version and merge their work on a remote repository. This allow multiple programmers to work on a big project with a minimized effort for synchronization.
 ***
 
 To start working with git:
