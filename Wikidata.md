@@ -26,6 +26,9 @@ Below python script searches categories and titles for Istanbul and retrieves co
     content = wikipedia.page('istanbul').content
     print(content)
 ```
+
+***
+
 Also Wikidata provides a query service using SPARQL through their query service end point [https://query.wikidata.org/sparql](https://query.wikidata.org/sparql). Programmer can send put and get requests toretreive or edit data using queries.
 A sample SPARQ query is below. It searches for the dogs in wikidata. 
 
