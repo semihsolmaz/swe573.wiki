@@ -1,3 +1,4 @@
+## Wikidata
 Wikidata is open and free knowledgebase that user can edit and view structured data. Wikidata stores structured data from projects such as Wikipedia, Wikivoyage, Wiktionary, Wikisource.
 
 Machines can read from data Wikidata using [wikimedia API](https://www.mediawiki.org/wiki/API:Main_page).
@@ -25,4 +26,18 @@ Below python script searches categories and titles for Istanbul and retrieves co
     content = wikipedia.page('istanbul').content
     print(content)
 ```
-Also Wikidata provides a query service using SPARQL through their query service end point [https://query.wikidata.org/sparql](https://query.wikidata.org/sparql)
+Also Wikidata provides a query service using SPARQL through their query service end point [https://query.wikidata.org/sparql](https://query.wikidata.org/sparql). Programmer can send put and get requests toretreive or edit data using queries.
+A sample SPARQ query is below. It searches for the dogs in wikidata. 
+
+```sql
+    #Dogs
+    SELECT ?item ?itemLabel 
+    WHERE 
+    {
+      ?item wdt:P31 wd:Q144.
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+    }
+```
+In the above query wd stands for "dog" and wdt stands for "instance of" (only brings results that are instance of dog).
+
+We can write and share queries and test them on wikidata using their [query editor](https://query.wikidata.org/).
