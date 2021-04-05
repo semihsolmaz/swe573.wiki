@@ -1,0 +1,3 @@
+Pubmed is a free resource to search and retrieve document meta-data for biomedical and life sciences literature. Pubmed database contains information such as title, abstract, authors, and keywords of biomedical documents, however it does not contain the full-text of articles (it provides links to full text articles when available).
+
+For more information see [PubMed website](https://pubmed.ncbi.nlm.nih.gov/about/).
