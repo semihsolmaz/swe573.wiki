@@ -37,3 +37,5 @@ Project specific terms are link to its [research ](https://github.com/semihsolma
 |30|Users should view activity history of articles in article details screen.|
 |31|Users should view article link on article details screen.|
 |32|Users should view their activity history in their profile page.|
+
+Further [questions](https://github.com/semihsolmaz/swe573/wiki/Requirement-elicitation-questions) for first customer interview.
