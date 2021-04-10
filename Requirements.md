@@ -1,3 +1,4 @@
+
 ## Requirements for Pubmed article tagging system
 Below are the initial set of requirements, they are subject to change in later stages.
 
@@ -37,5 +38,19 @@ Project specific terms are link to its [research ](https://github.com/semihsolma
 |30|Users should view activity history of articles in article details screen.|
 |31|Users should view article link on article details screen.|
 |32|Users should view their activity history in their profile page.|
+|33|Admin shall approve a sign up request|
+|34|Admin shall deactivate a user.|
+|35|Provide information about search results such as most used tags in results, context information on result|
+|36|System shall generate interest information for users based on their activity|
+|37|System shall sort search results based on search algorithm confidence|
+|38|User shall apply for a system account using their email address and a comment|
+|39|Users shall report tags on a article|
+|40|Users shall save a query(search)|
+|41|Users shall search articles by combining keywords with and, or and not operators|
+|42|Users shall search for articles using specific field information such as author, year etc. |
+|43|Users shall view related articles in article detail screen|
+|44|Users should be notified of activities related to their saved queries.|
+|45|Users should list possibly related untagged articles for a created article (semi-auto tagging)|
+
 
 Further [questions](https://github.com/semihsolmaz/swe573/wiki/Requirement-elicitation-questions) for first customer interview.
