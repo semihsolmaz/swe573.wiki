@@ -9,8 +9,8 @@
 ***
 **Mockups:**<br>Use [this link](https://semihsolmaz.github.io/tagPubMockup/) for a mockup website that displays basic GUI functionality.
 1. [Home page](https://github.com/semihsolmaz/swe573/wiki/Home-page)
-2. Tags Page
-3. Article Details Page<br>
+2. [Tags list page](https://github.com/semihsolmaz/swe573/wiki/TagsList-and-Tag-creation-mockups)
+3. [Article details page](https://github.com/semihsolmaz/swe573/wiki/article-detail-page-mockup)<br>
 
 **Scenarios:**
 1. [Search Articles](https://github.com/semihsolmaz/swe573/wiki/Scenario-1:-Search-Articles)
