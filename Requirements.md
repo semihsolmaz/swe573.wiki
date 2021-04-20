@@ -58,25 +58,26 @@ Project specific terms are link to its [research ](https://github.com/semihsolma
 |34|Users shall add multiple tags to an [article](https://github.com/semihsolmaz/swe573/wiki/Glossary) at once.|31
 |35|Users shall remove a tag from articles.|31
 |36|Users shall report tags on a article|
+|37|Users shall follow tags to get notification for newly tagged articles|
 
 ### Article details
 |#|Requirement| Related to|
 |-|-|-|
-|37|Users shall go to article details screen using links on search results list.|23
 |38|Users shall view article title, authors, publication name, date, abstract, references, citations information on article detail screen|15
 |39|Users should view activity history of articles in article details screen.|13
 |40|Users should view article link on article details screen.|
 |41|Users shall view article tags on article details screen.|31
 |42|Users shall view related articles in article detail screen|
+|43|Users shall go to article details screen using links on search results list.|23
 
 ### Others
 |#|Requirement| Related to|
 |-|-|-|
-|11|[Users](https://github.com/semihsolmaz/swe573/wiki/Glossary) shall access the system using a web browser.|
-|29|Users should share an article with another user from article detail page.|
-|32|Users should view their activity history in their profile page.|13
-|44|Users should be notified of activities related to their saved queries.|26
-|45|Users should list possibly related untagged articles for a created tag (semi-auto tagging)|31
+|44|[Users](https://github.com/semihsolmaz/swe573/wiki/Glossary) shall access the system using a web browser.|
+|45|Users should share an article with another user from article detail page.|
+|46|Users should view their activity history in their profile page.|13
+|47|Users should be notified of activities related to their saved queries.|26
+|48|Users should list possibly related untagged articles for a created tag (semi-auto tagging)|31
 
 
 Further [questions](https://github.com/semihsolmaz/swe573/wiki/Requirement-elicitation-questions) for first customer interview.
