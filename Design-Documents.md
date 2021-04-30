@@ -1,5 +1,3 @@
-# Design Documents
-
 Design artifact for TagPub project is documented under this page.
 ***
 ## Use Case Diagrams
