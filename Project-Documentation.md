@@ -4,7 +4,7 @@
 
 * [Project Glossary](https://github.com/semihsolmaz/swe573/wiki/Glossary)
 * [Specific requirements](https://github.com/semihsolmaz/swe573/wiki/Requirements).<br>
-* [Design Documents](https://github.com/semihsolmaz/swe573/wiki/Design).<br>
+* [Design Documents](https://github.com/semihsolmaz/swe573/wiki/Design-Documents).<br>
 
 
 ***
