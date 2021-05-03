@@ -3,6 +3,10 @@
 
 ***
 
+## Save Article
+![Save Article sequence diagram](https://github.com/semihsolmaz/swe573/blob/main/designDiagrams/swe573seqdiagrams-SaveArticles.png)
+<br>More details for saving an indexing an article check [Activity Diagrams](https://github.com/semihsolmaz/swe573/wiki/Activity-Diagrams).
+***
 ## Create Tag
 ![Create Tag sequence diagram](https://github.com/semihsolmaz/swe573/blob/main/designDiagrams/swe573seqdiagrams-CreateTag.png)
 
