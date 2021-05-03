@@ -2,6 +2,7 @@ Design documents including diagrams and other documentation for TagPub project c
 * [Use case diagrams](https://github.com/semihsolmaz/swe573/wiki/Use-Case-Diagrams)
 * [Class diagrams](https://github.com/semihsolmaz/swe573/wiki/Class-diagrams)
 * [Sequence Diagrams](https://github.com/semihsolmaz/swe573/wiki/Sequence-Diagrams)
+* [Activity Diagrams](https://github.com/semihsolmaz/swe573/wiki/Activity-Diagrams)
 ***
 
 ### High level system overview:
